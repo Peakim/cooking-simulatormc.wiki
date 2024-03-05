@@ -1,7 +1,7 @@
 Welcome to the cooking-simulatormc wiki!
 
 
-#  All Food you can craft with command:
+#  FoodList
 
 - /Makefood Toast
  needed: 3 Wheat
